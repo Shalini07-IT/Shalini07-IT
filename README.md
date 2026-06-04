@@ -107,40 +107,6 @@ print(me.motto())
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shalini07-IT&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Shalini07-IT&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Shalini's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Shalini07-IT&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/Shalini07-IT)
-
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Shalini07-IT&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/Shalini07-IT)
-
-</div>
-
----
-
 ## 💼 Experience & Leadership
 
 <details>
@@ -218,7 +184,7 @@ print(me.motto())
 | ⚡ | **Multiple Hackathon Participant** | Built innovative real-world solutions in 24-hour hackathons and technical symposiums |
 | 🤖 | **30+ AI Mini Projects** | Independently completed 30+ AI/ML projects strengthening expertise in computer vision & ML |
 | 📜 | **Multi-Platform Certifications** | Certified by Red Hat, Amazon Web Services, Google, and Microsoft |
-| 📚 | **CGPA: 8.43** | Maintaining strong academic performance in B.Tech IT at GRT Institute (Anna University) |
+| 📚 | **CGPA: 8.48** | Maintaining strong academic performance in B.Tech IT at GRT Institute (Anna University) |
 
 </div>
 
